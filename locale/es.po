@@ -81,3 +81,11 @@ msgstr "Administrador"
 msgctxt "view:asset:"
 msgid "Managers"
 msgstr "Administradores"
+
+msgctxt "field:asset.manager,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "model:ir.rule.group,name:rule_group_asset"
+msgid "Asset Manager Company Rule"
+msgstr "Regla de gestores de activos por empresa"
